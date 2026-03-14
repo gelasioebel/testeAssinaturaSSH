@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>testeAssinaturaSSH</title>
+  <title>Teste de Assinatura SSH</title>
   <style>
     body {
       font-family: Arial, sans-serif;
@@ -12,66 +12,63 @@
       padding: 0 20px;
       color: #333;
     }
-    h1 { color: #0366d6; }
-    h2 { color: #24292e; border-bottom: 1px solid #eaecef; padding-bottom: 8px; }
-    code { background: #f6f8fa; padding: 2px 6px; border-radius: 4px; font-size: 0.95em; }
+    h1 { color: #0057a8; }
+    section { margin-bottom: 24px; }
+    code {
+      background: #f4f4f4;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.95em;
+    }
     pre {
-      background: #f6f8fa;
-      padding: 16px;
+      background: #f4f4f4;
+      padding: 12px;
       border-radius: 6px;
       overflow-x: auto;
-      font-size: 0.9em;
     }
     .badge {
       display: inline-block;
-      padding: 3px 10px;
-      border-radius: 12px;
-      font-size: 0.85em;
-      font-weight: bold;
       background: #2ea44f;
       color: #fff;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-size: 0.85em;
+      margin-left: 8px;
     }
-    ul { line-height: 1.8; }
   </style>
 </head>
 <body>
+  <h1>Teste de Assinatura SSH <span class="badge">Verified</span></h1>
 
-  <h1>testeAssinaturaSSH</h1>
-  <p>Teste de assinatura de commits utilizando chaves SSH no Git.</p>
+  <section>
+    <h2>Estrutura do Repositório</h2>
+    <ul>
+      <li><code>index.html</code> — Esta página</li>
+      <li><code>README.md</code> — Documentação do projeto</li>
+      <li><code>LICENSE</code> — Licença MIT</li>
+    </ul>
+  </section>
 
-  <h2>Estrutura do Repositório</h2>
-  <ul>
-    <li><code>index.html</code> — Esta página</li>
-    <li><code>README.md</code> — Descrição do projeto</li>
-    <li><code>LICENSE</code> — Licença MIT (Copyright © 2026 Gelasio Ebel Junior)</li>
-  </ul>
+  <section>
+    <h2>Licença</h2>
+    <p>
+      Este projeto está licenciado sob a <strong>Licença MIT</strong>, que permite
+      uso, cópia, modificação e distribuição do software com atribuição de crédito
+      ao autor original. Consulte o arquivo <code>LICENSE</code> para mais detalhes.
+    </p>
+  </section>
 
-  <h2>Licença</h2>
-  <p>Este projeto está licenciado sob a <strong>Licença MIT</strong>, uma licença permissiva de código aberto,
-  similar em espírito à licença ISC/OpenBSD. Consulte o arquivo <code>LICENSE</code> para o texto completo.</p>
-
-  <h2>Commits Verificados</h2>
-  <p>
-    <span class="badge">✔ Verified</span>
-  </p>
-  <p>
-    Os commits deste repositório são assinados com chaves SSH, garantindo autenticidade e integridade.
-    Para configurar a assinatura de commits via SSH:
-  </p>
-  <pre>
-# Definir o formato de assinatura como SSH
-git config --global gpg.format ssh
-
-# Especificar a chave SSH a ser utilizada
-git config --global user.signingkey ~/.ssh/id_ed25519.pub
-
-# Assinar todos os commits automaticamente
-git config --global commit.gpgsign true
-  </pre>
-  <p>
-    Após a configuração, o GitHub exibirá o selo <em>Verified</em> nos commits assinados,
-    confirmando que foram criados pelo titular da chave SSH registrada na conta.
-  </p>
-
+  <section>
+    <h2>Commits Verificados via Chave SSH</h2>
+    <p>
+      Os commits neste repositório são assinados com uma chave SSH, garantindo a
+      autenticidade e integridade de cada alteração. Para verificar localmente:
+    </p>
+    <pre>git log --show-signature</pre>
+    <p>
+      O status <em>Verified</em> é exibido no GitHub para cada commit assinado com
+      uma chave SSH configurada no perfil do autor.
+    </p>
+  </section>
 </body>
 </html>
